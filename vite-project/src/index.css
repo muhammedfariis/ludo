@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-linear-to-br from-indigo-900 via-purple-900 to-pink-900 min-h-screen;
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  
+  .text-shadow-lg {
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+  }
+}
+.grid-cols-13 {
+  grid-template-columns: repeat(13, minmax(0, 1fr));
+}
+
+
+
+@keyframes coinJump {
+  0% { transform: translateY(0) scale(1.25); }
+  50% { transform: translateY(-15px) scale(1.4); }
+  100% { transform: translateY(-4px) scale(1.25); }
+}
+
+.coin-moving {
+  animation: coinJump 0.4s ease-in-out;
+}
+
+/* Base Styles for the 15x15 grid */
+.grid-cols-15 {
+  grid-template-columns: repeat(15, minmax(0, 1fr));
+}
+.grid-rows-15 {
+  grid-template-rows: repeat(15, minmax(0, 1fr));
+}
